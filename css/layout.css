@@ -1,0 +1,41 @@
+.topbar {
+  padding: 16px;
+  border-bottom: 1px solid #1f1f2a;
+}
+
+.container {
+  display: flex;
+  height: calc(100vh - 64px);
+}
+
+.sidebar {
+  width: 260px;
+  padding: 16px;
+  border-right: 1px solid #1f1f2a;
+  background: #121218;
+}
+
+.main {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.sidebar {
+  transition: width 0.25s ease, padding 0.25s ease;
+  overflow: hidden;
+}
+
+.sidebar.collapsed {
+  width: 60px;
+  padding: 16px 8px;
+}
+
+.sidebar.collapsed .filters {
+  display: none;
+}
+
+#toggleSidebar {
+  width: 100%;
+  margin-bottom: 12px;
+}

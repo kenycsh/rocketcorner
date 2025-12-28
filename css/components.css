@@ -1,0 +1,52 @@
+.filters h3 {
+  margin-top: 16px;
+  margin-bottom: 4px;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.filters select,
+.filters input {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+#clearFilters {
+  margin-top: 16px;
+  width: 100%;
+  background: #2a2a35;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #16161d;
+  border-radius: 10px;
+  padding: 12px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.card .name {
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+.card .price {
+  margin-top: 4px;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}

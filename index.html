@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rocket Corner</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <h1>Rocket Corner</h1>
+  </header>
+
+  <div class="container">
+
+    <aside class="sidebar" id="sidebar">
+      <button id="toggleSidebar">Filtros</button>
+
+      <div class="filters">
+        <h3>Artista</h3>
+        <select id="artistFilter"></select>
+
+        <h3>Set</h3>
+        <select id="setFilter"></select>
+
+        <h3>Tipo</h3>
+        <select id="typeFilter"></select>
+
+        <h3>Idioma</h3>
+        <select id="languageFilter">
+          <option value="">Todos</option>
+          <option value="en">Inglés</option>
+          <option value="es">Español</option>
+          <option value="jp">Japonés</option>
+        </select>
+
+        <h3>Precio</h3>
+        <input type="number" id="minPrice" placeholder="Mínimo">
+        <input type="number" id="maxPrice" placeholder="Máximo">
+
+        <button id="clearFilters">Limpiar Filtros</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="cardGrid" class="card-grid">
+        <!-- Las Cartas Van Aquí -->
+      </div>
+    </main>
+
+
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/filters.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rocket Corner | Admin</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <h1>Rocket Corner — Admin</h1>
+    <button id="logoutBtn">Salir</button>
+  </header>
+
+  <main class="main">
+    <h2>Panel De Administración</h2>
+
+    <p>Desde Aquí Podrás:</p>
+    <ul>
+      <li>Asignar Precios</li>
+      <li>Controlar Stock</li>
+      <li>Editar Condición</li>
+    </ul>
+
+<h3>Agregar Carta</h3>
+
+<input id="cardId" placeholder="ID De La Carta">
+<input id="price" placeholder="Precio">
+<input id="stock" placeholder="Stock">
+<input id="condition" placeholder="Condición">
+
+<button id="saveCard">Guardar</button>
+
+<p id="adminMsg"></p>
+
+
+    <p style="opacity:.7;">(Se Conecta En El Siguiente Paso)</p>
+  </main>
+
+ <script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+
+</body>
+</html>
